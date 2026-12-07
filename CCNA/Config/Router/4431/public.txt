@@ -22,7 +22,9 @@ Authorized users only!
  banner exec #
 Welcome to the router!
 #
-
+ 
+ ntp server 112.104.189.124
+ ntp master
  interface gigabitEthernet 0/0/0
   !
   no shutdown
