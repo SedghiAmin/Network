@@ -1,0 +1,31 @@
+enable
+!
+conf t
+ !
+ hostname r1
+ ip domain-name fam.ir
+ username adminl secret 123456
+ enable secret 123
+ crypto key generate rsa
+ yes
+ 1024
+ ip ssh version 2
+ enable secret 123
+ banner motd #
+This is MOTD Banner
+#
+
+ banner login #
+Authorized users only!
+#
+
+ banner exec #
+Welcome to the router!
+#
+
+ interface gigabitEthernet 0/0/0
+  !
+  no shutdown
+  ip address 192.168.10.1 255.255.255.0
+  exit
+  !
