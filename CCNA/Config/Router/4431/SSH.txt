@@ -1,0 +1,16 @@
+enable
+123
+!
+conf t
+ !
+ line vty 0 4
+  !
+  login local
+  ! login authentication LoginAuthenList
+  transport input ssh
+  transport output none
+  exec-timeout 0
+  logging synchronous
+  exit
+  !
+ !

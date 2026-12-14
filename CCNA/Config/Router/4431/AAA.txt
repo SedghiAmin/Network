@@ -1,0 +1,21 @@
+enable
+123
+!
+conf t
+ !
+ aaa new-model
+ radius server ISEserver
+  !
+  address ipv4 192.168.10.10
+  key cisco123
+  exit
+  !
+ aaa authentication enable default group radius enable
+ aaa authentication login LoginAuthenList group radius local
+ line vty 0 4
+  !
+  login authentication LoginAuthenList
+  exit
+  !
+ !
+!

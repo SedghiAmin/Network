@@ -1,0 +1,14 @@
+enable
+123
+!
+conf t
+ !
+ line console 0
+  !
+  login local
+  ! login authentication LoginAuthenList
+  exec-timeout 0
+  logging synchronous
+  exit
+  !
+ !
