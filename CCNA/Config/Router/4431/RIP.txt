@@ -1,0 +1,12 @@
+en
+!
+ conf t
+ !
+ router rip
+  !
+  version 2
+  no auto-summary
+  network A.B.C.D
+  !
+ !
+!
